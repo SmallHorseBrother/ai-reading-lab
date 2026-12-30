@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103e35">
+  <title>读书摘录卡 · AI Reading Lab</title>
+  <link rel="stylesheet" href="practice.css">
+  <script defer src="engine.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="practice.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#learn">
+        <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+          <rect width="42" height="42" rx="13" fill="#103e35"/>
+          <g fill="none" stroke="#d9fb87" stroke-width="2.6" stroke-linejoin="round">
+            <path d="M8 23Q18 5 34 19Q24 37 8 23Z"/>
+            <circle cx="21" cy="21" r="4"/>
+            <path d="M10 18Q14 9 26 9M32 24Q28 33 16 33"/>
+          </g>
+        </svg>
+        <span>Reading Lab</span>
+      </a>
+      <nav aria-label="实践流程">
+        <a href="#learn"><b>01</b>个性化讲解</a>
+        <a href="#work"><b>02</b>实训工作台</a>
+        <a href="#report"><b>03</b>能力档案</a>
+      </nav>
+      <div class="tools">
+        <span class="mode" id="mode">本地演示</span>
+        <a id="back" href="/" hidden>返回课程</a>
+        <button id="reset" title="清空本次实践记录" aria-label="重新开始"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="app"><noscript>请在浏览器中启用 JavaScript。</noscript></main>
+  <dialog id="reset-box">
+    <h2>重新开始这堂课？</h2>
+    <p>将清除这项练习在本标签页的答题记录，以及此浏览器保存的练习摘录。其他课程不受影响。</p>
+    <form method="dialog"><button class="outline" value="cancel">取消</button><button class="primary" value="confirm">确认重新开始</button></form>
+  </dialog>
+</body>
+</html>

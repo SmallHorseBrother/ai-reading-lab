@@ -4,6 +4,12 @@
 
 Learn from local books with layered explanations, quizzes, feedback and spaced review. A small Python CLI and Streamlit app, with an OpenAI-compatible model API of your choice.
 
+## 先用两分钟体验一堂实践课
+
+下载本分支或克隆仓库，用浏览器打开 [practice/index.html](practice/index.html)。在文学、设计、商科三个背景里任选一个，预测读书摘录能否保留，再亲手刷新、复测并打印学习档案。基础体验无需安装依赖。可选 AI 讲解、数据边界和测试说明见 [实践课指南](practice/README.md)。
+
+![用设计工作室解释页面存储](docs/images/practice.jpg)
+
 ## 它能做什么
 
 - 读取一本书或一个目录中的多份 TXT、DOCX、文本型 PDF。
